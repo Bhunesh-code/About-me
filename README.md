@@ -1,18 +1,16 @@
-# About-me
-
 # Hi there, I'm Bhunesh Dadheech! 👋 
-### 📊 Data Analyst & Data Science Master's Graduate
+### 📊 Data Analyst & Insights Engineer | Data Science Graduate
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhunesh-dadheech)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhuneshdadheech362@gmail.com)
-⚡ **Based in Ireland (Full Work Authorization)**
+⚡ **Based in Ireland (Full Work Authorization / Stamp 1G)**
 
 ---
 
 ## 🚀 About Me
-[cite_start]I am a **Data Analyst & Insight Engineer** with 2+ years of experience turning complex, messy datasets into strategic business decisions[cite: 4]. [cite_start]I specialize in building robust data pipelines, designing clean dimensional models, and deploying predictive analytics[cite: 5, 6]. 
+I am a **Data Analyst** with 2+ years of professional experience translating massive, complex datasets into high-impact business decisions. I specialize in building optimized data pipelines, architecting modern data warehouse models, and deploying predictive analytics. 
 
-[cite_start]Recently graduated with an **MSc in Data Science & Analytics** from University College Cork[cite: 7, 42]. [cite_start]I thrive at the intersection of data engineering (moving data efficiently) and data analytics (proving business value)[cite: 5, 6].
+I recently completed my **MSc in Data Science & Analytics** at University College Cork. My strength lies right at the intersection of **Data Engineering** (moving and modeling data cleanly) and **Data Science** (unlocking actionable insights and forecasting metrics).
 
 ---
 
@@ -20,49 +18,55 @@
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages & Analytics** | [cite_start]`Python (Pandas, NumPy, Scikit-learn, Statsmodels)` `Advanced SQL` [cite: 9, 14] |
-| **Cloud & Architecture** | [cite_start]`Azure Databricks` `Azure Data Factory` `Microsoft Fabric` `AWS (S3, Glue, Athena)` `Snowflake` [cite: 5, 8, 9, 13] |
-| **Data Engineering** | [cite_start]`Apache Airflow` `ETL/ELT Design` `Dimensional Modelling (Star/Snowflake)` [cite: 8, 9, 16] |
-| **BI & Visualization** | [cite_start]`Power BI` `Tableau` `Matplotlib` `Executive KPI Dashboards` [cite: 10, 31] |
+| **Languages & Analytics** | `Python (Pandas, NumPy, Scikit-learn, Statsmodels)` `Advanced SQL (PostgreSQL, T-SQL)` |
+| **Cloud Architectures** | `Azure Databricks` `Azure Data Factory` `Microsoft Fabric` `AWS (S3, Glue, Athena, EC2)` |
+| **Data Warehousing & ETL** | `Snowflake` `Azure Synapse` `Apache Airflow` `dbt` `Dimensional Modeling (Star/Snowflake)` |
+| **BI & Visualization** | `Power BI` `Tableau` `Matplotlib` `Seaborn` `Executive KPI Dashboards` |
 
 ---
 
 ## 📈 Impact by the Numbers (Key Achievements)
-* [cite_start]⚡ **-35% Latency**: Cut data ingestion latency across millions of records using Python/SQL pipelines[cite: 13].
-* [cite_start]⚙️ **-20% Run Time**: Refactored 50+ complex queries optimized for Azure Synapse and Snowflake[cite: 15].
-* [cite_start]🛡️ **99.9% Uptime**: Reduced pipeline failures by 15% via automated Airflow DAGs and strict data lineage[cite: 16].
-* [cite_start]🔮 **+51% ML Lift**: Developed Random Forest & Ridge Regression models beating baseline metrics for forecasting[cite: 30].
+* ⚡ **-35% Latency:** Reduced data ingestion latency across millions of financial records using optimized Python & SQL pipelines.
+* ⚙️ **-20% Run Time:** Refactored 50+ legacy, resource-heavy SQL queries across Azure Synapse and Snowflake ecosystems.
+* 🛡️ **99.9% Uptime:** Minimized pipeline failures by 15% through robust Airflow DAG task management and data validation checkpoints.
+* 🔮 **+51% ML Lift:** Engineered Random Forest & Ridge Regression models that significantly outperformed baseline financial forecasting metrics.
 
 ---
 
 ## 📁 Featured Projects
 
-### 🌟 [The Flying Enterprise Cork — AWS ETL & Analytics Pipeline](YOUR_PROJECT_LINK)
-[cite_start]*Built a production-grade analytics workflow simulating local business revenue streams.* [cite: 27, 31]
-* [cite_start]**Engineering:** Engineered a 5-stage Extract-Validate-Transform-Load-Query pipeline using **AWS S3, Glue, and Athena** featuring a custom JSON audit trail[cite: 28].
-* [cite_start]**Analytics:** Designed a multi-table schema leveraging `RANK()` window functions and YoY pivot aggregations[cite: 29].
-* [cite_start]**Data Science & BI:** Built **Random Forest** forecasting models and structured an interactive 5-panel executive dashboard tracking EUR 2.06M in revenue[cite: 30, 31].
+### 🌟 [The Flying Enterprise Cork — End-to-End AWS ETL Pipeline](https://github.com/OmDoshi13)
+*Built a cloud-native business intelligence architecture simulating local enterprise revenue.*
+* **Data Engineering:** Developed a 5-stage Extract-Validate-Transform-Load-Query automation pipeline using **AWS S3, Glue, Lambda, and Athena**, incorporating a custom automated JSON audit trail.
+* **Analytics:** Designed standard dimensional models featuring advanced analytical window functions and YoY aggregations.
+* **Data Science & BI:** Deployed **Random Forest** forecasting algorithms and structured an interactive 5-panel executive dashboard tracking over €2.06M in revenue.
 
-### 🤖 [Reinforcement Learning for Elevator Scheduling (MSc Dissertation)](YOUR_PROJECT_LINK)
-[cite_start]*Advanced AI simulation to optimize real-time asset scheduling under stochastic demand.* [cite: 33, 34]
-* [cite_start]Benchmarked **DQN** and **PPO** algorithms against traditional Q-Learning in a custom-built environment[cite: 34].
-* [cite_start]Engineered custom metric architectures that successfully minimized passenger wait times during peak load workloads[cite: 35].
+### 🤖 [Reinforcement Learning for Elevator Scheduling (MSc Dissertation)](https://github.com/OmDoshi13)
+*Advanced AI simulation engineered to optimize real-time asset scheduling under stochastic transit demands.*
+* Benchmarked Deep Q-Networks (**DQN**) and Proximal Policy Optimization (**PPO**) against traditional reinforcement learning variants in a custom Gym environment.
+* Engineered custom metric monitoring architectures that successfully minimized passenger average wait times during peak building traffic patterns.
 
 ---
 
 ## 📜 Certifications & Publications
-* [cite_start]🎓 **MSc in Data Science & Analytics** - University College Cork [cite: 42]
-* [cite_start]💼 **Power BI Job Simulation** - PwC via Forage [cite: 37]
-* [cite_start]🧠 **Supervised Machine Learning** - Stanford University [cite: 39]
-* [cite_start]✍️ **Published Author**: *"Ethical Natural Language Processing"* (Presented to 200+ delegates) [cite: 40]
+* 🎓 **MSc in Data Science & Analytics** – University College Cork
+* 💼 **Power BI Job Simulation Certificate** – PwC (via Forage)
+* 🧠 **Supervised Machine Learning: Regression and Classification** – Stanford University / DeepLearning.AI
+* ✍️ **Published Author:** *"Ethical Natural Language Processing: Balancing Capability with Responsibility"* (Presented to over 200 international academic delegates)
 
 ---
 
 ## 📊 GitHub Stats & Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=OmDoshi13&show_icons=true&theme=visual_studio_dark&include_all_commits=true" alt="Bhunesh GitHub Stats" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=OmDoshi13&show_icons=true&theme=visual_studio_dark&include_all_commits=true" alt="Bhunesh's GitHub Stats" height="180px"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmDoshi13&layout=compact&theme=visual_studio_dark" alt="Top Languages" height="180px"/>
 </p>
 
-[cite_start]💬 **Let's connect!** I am actively looking for Data Analyst, Data Engineer, or Data Scientist positions in Ireland and remotely[cite: 4, 7].
+---
+
+## 🤝 Let's Connect!
+I am actively exploring opportunities for **Data Analyst, Data Engineer, or Insights Analyst** roles across Ireland and Europe. If your team is hunting for a data professional who values clean code, bulletproof pipelines, and clear commercial data storytelling, let’s get in touch!
+
+* 💬 Ask me about **Azure Databricks, pipeline optimization, or why data modeling matters.**
+* 📫 Reach out directly via email at **[bhuneshdadheech362@gmail.com](mailto:bhuneshdadheech362@gmail.com)**
