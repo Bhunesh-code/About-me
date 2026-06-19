@@ -13,15 +13,14 @@ I am a **Data Analyst** with 2+ years of professional experience translating mas
 I recently completed my **MSc in Data Science & Analytics** at University College Cork. My strength lies right at the intersection of **Data Engineering** (moving and modeling data cleanly) and **Data Science** (unlocking actionable insights and forecasting metrics).
 
 ---
-
 ## 🛠️ Tech Stack & Toolbox
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages & Analytics** | `Python (Pandas, NumPy, Scikit-learn, Statsmodels)` `Advanced SQL (PostgreSQL, T-SQL)` |
-| **Cloud Architectures** | `Azure Databricks` `Azure Data Factory` `Microsoft Fabric` `AWS (S3, Glue, Athena, EC2)` |
-| **Data Warehousing & ETL** | `Snowflake` `Azure Synapse` `Apache Airflow` `dbt` `Dimensional Modeling (Star/Snowflake)` |
-| **BI & Visualization** | `Power BI` `Tableau` `Matplotlib` `Seaborn` `Executive KPI Dashboards` |
+| **Languages & Analytics** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/> <br> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white"/> |
+| **Cloud Architectures** | <img src="https://img.shields.io/badge/Azure%20Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/> <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white"/> <img src="https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white"/> <br> <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white"/> <img src="https://img.shields.io/badge/AWS%20Glue-FF9900?style=flat-square&logo=amazon-aws&logoColor=white"/> <img src="https://img.shields.io/badge/AWS%20Athena-232F3E?style=flat-square&logo=amazon-aws&logoColor=white"/> <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazon-ec2&logoColor=white"/> |
+| **Data Warehousing & ETL** | <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/> <img src="https://img.shields.io/badge/Azure%20Synapse-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white"/> <img src="https://img.shields.io/badge/Apache%20Airflow-017CE1?style=flat-square&logo=apache-airflow&logoColor=white"/> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/> <br> `Dimensional Modeling (Star/Snowflake)` |
+| **BI & Visualization** | <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=power-bi&logoColor=black"/> <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white"/> <br> `Executive KPI Dashboards` |
 
 ---
 
