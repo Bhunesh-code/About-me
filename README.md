@@ -35,13 +35,13 @@ I recently earned my **MSc in Data Science & Analytics** from University College
 
 ## 📁 Featured Projects
 
-### 🌟 [The Flying Enterprise Cork — AWS ETL, ML & Power BI Architecture](https://github.com/OmDoshi13)
+### 🌟 [The Flying Enterprise Cork — AWS ETL, ML & Power BI Architecture]
 *Designed and engineered a complete end-to-end cloud business intelligence pipeline analyzing enterprise revenues.*
 * **Data Engineering & Automation:** Engineered an automated, production-grade 5-stage Extract-Validate-Transform-Load-Query execution workflow spanning **AWS S3, AWS Glue, AWS Lambda, and AWS Athena**, backed by an automated JSON pipeline auditing framework.
 * **Analytical Modeling:** Modeled scalable Star/Snowflake schemas utilizing advanced T-SQL analytical window functions (`RANK()`, `PARTITION BY`) and complex YoY rolling aggregations.
 * **Data Science & BI Application:** Built predictive **Random Forest** regression loops to model upcoming revenue trends while anchoring interactive 5-panel management dashboards tracking **€2.06M in revenue**.
 
-### 🤖 [Reinforcement Learning for Elevator Dispatch Scheduling (MSc Dissertation)](https://github.com/OmDoshi13)
+### 🤖 [Reinforcement Learning for Elevator Dispatch Scheduling (MSc Dissertation)]
 *Advanced computational AI system built to solve multi-asset scheduling problems under stochastic passenger transit loads.*
 * Formulated custom simulation structures to benchmark **Deep Q-Networks (DQN)** and **Proximal Policy Optimization (PPO)** agents against classic heuristic and Q-Learning approaches.
 * Developed rigorous internal metric instrumentation capturing multi-variate wait distributions, effectively reducing commuter wait delays during severe high-peak system traffic configurations.
